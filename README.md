@@ -85,6 +85,7 @@ The figure and table below presents an overview of LLM-Generated Text Detectors.
 | Smodin AI Detector | 50k chars | $12/mo | ✓ | ✓ | [smodin.io](https://smodin.io/ai-content-detector) |
 | Scribbr | 500 words/check | $19.95 · unlimited |   | ✓ | [scribbr.com](https://www.scribbr.com/ai-detector/) |
 | QuillBot | 1,200 words/scan | ~$8.33 · unlimited |   | ✓ | [quillbot.com](https://quillbot.com/ai-content-detector) |
+| Solvely AI Detector | Unlimited | $12.99/mo · Pro plan |   | ✓ | [solvely.ai](https://solvely.ai/ai-detector) |
 | Draft & Goal | 2k words | $9.99/mo · 200k words |   | ✓ | [detector.dng.ai](https://detector.dng.ai/) |
 | BrandWell | 2,500 chars | $199/yr · WriteWell plan |   | ✓ | [brandwell.ai](https://brandwell.ai/ai-content-detector/) |
 | Undetectable AI | — | $5/mo · 10k words | ✓ | ✓ | [undetectable.ai](https://undetectable.ai/) |
